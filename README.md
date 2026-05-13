@@ -85,4 +85,6 @@ Instead of constantly refreshing an application to get a spot, users can join a 
     - Click the **Run** button to build and launch the app.
 
 
-### Contributions
+### Credits
+
+Application developed by Vikasini Senthilkumar and team.
